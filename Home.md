@@ -19,8 +19,11 @@ Consultes realitzades: last.fm/api/show/album.getInfo
   - També un _nom de cançó_ > track=believe
   - I una _api key_ > api_key=d30c30f2e4eddeb7eac9ca3f90272243&
 
+   - Amb aquests tres parametres formarem la consulta a l'api de la seguent manera:
+   **!!**IMPORTANT**!!** per diferenciar els parametres dins la consulta farem servir el component **&**
+
  ```javascript
 var urlquery ="http://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=d30c30f2e4eddeb7eac9ca3f90272243&artist=cher&track=believe&format=json";
  ```
 
-  - En aquesta url podem veure com donem tots els parametres requerits, **artist=cher**
+> Si la consulta es correcta, el resultat esperat es un arxiu en format **.json **
