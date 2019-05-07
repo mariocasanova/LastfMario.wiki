@@ -13,7 +13,7 @@ Consultes realitzades: last.fm/api/show/album.getInfo
    - **lang** (Opcional): el idioma para devolver la biografía, expresado como un código ISO 639 alpha-2.
    - **api_key** (Requerido): Una clave API de Last.fm.
 
-> Com es pot veure en el moment de realitzar la crida d'aquella funció, esperan't informació proporcionada per la api, la crida de la funció te uns parametres opcionals, i altres que son requerits.
+ - Com es pot veure en el moment de realitzar la crida d'aquella funció, esperan't informació proporcionada per la api, la crida de la funció te uns parametres opcionals, i altres que son requerits.
   
   - Necessitem un _nom d'artista_ requerit > artist=cher
   - També un _nom de cançó_ > track=believe
@@ -26,4 +26,4 @@ Consultes realitzades: last.fm/api/show/album.getInfo
 var urlquery ="http://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=d30c30f2e4eddeb7eac9ca3f90272243&artist=cher&track=believe&format=json";
  ```
 
-> Si la consulta es correcta, el resultat esperat es un arxiu en format **.json **
+ - Si la consulta es correcta, el resultat esperat es un arxiu en format **.json **
