@@ -15,8 +15,12 @@ Consultes realitzades: last.fm/api/show/album.getInfo
 
 > Com es pot veure en el moment de realitzar la crida d'aquella funció, esperan't informació proporcionada per la api, la crida de la funció te uns parametres opcionals, i altres que son requerits.
   
-  - Necessitem un nom d'artista requerit
+  - Necessitem un _nom d'artista_ requerit > artist=cher
+  - També un _nom de cançó_ > track=believe
+  - I una _api key_ > api_key=d30c30f2e4eddeb7eac9ca3f90272243&
 
  ```javascript
 var urlquery ="http://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=d30c30f2e4eddeb7eac9ca3f90272243&artist=cher&track=believe&format=json";
  ```
+
+  - En aquesta url podem veure com donem tots els parametres requerits, **artist=cher**
