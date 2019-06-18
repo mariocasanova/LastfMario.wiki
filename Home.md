@@ -4,7 +4,7 @@ API Consultada: last.fm/es/api
 Consultes realitzades: last.fm/api/show/album.getInfo
 Consultes realitzades: https://www.last.fm/api/show/track.getInfo
 
- - Consulta sense _autorització_, la qual ens demana diferents parametres > 
+> Consulta sense _autorització_, la qual ens demana diferents parametres > 
 
 Exemple URLs
 
@@ -34,7 +34,7 @@ var urlquery ="http://ws.audioscrobbler.com/2.0/?method=track.getInfo&api_key=d3
 
  - Si la consulta es correcta, el resultat esperat es un arxiu en format **.json **
 
-- Consulta sense _autorització_, la qual ens demana diferents parametres > 
+> Consulta sense _autorització_, la qual ens demana diferents parametres > 
 
 Exemple URLs
 
